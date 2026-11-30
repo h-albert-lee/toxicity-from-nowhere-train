@@ -14,7 +14,11 @@ dependencies = [
   "scipy",
   "pyyaml",
   "pillow",
+  "matplotlib",
 ]
 
 [project.optional-dependencies]
 dev = ["black", "ruff"]
+
+[tool.setuptools.packages.find]
+include = ["vlm_intrinsic_tox*"]
